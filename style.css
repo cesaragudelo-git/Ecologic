@@ -1,0 +1,186 @@
+/* --- CONFIGURACIÓN DE COLORES Y FUENTES PARA ECOLOGIC --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4fdf4; /* Verde muy pálido de fondo */
+    color: #333;
+}
+
+/* --- ESTILO DEL MENÚ DE NAVEGACIÓN (Punto 6 del ACA) --- */
+nav {
+    background-color: #022c22; /* Un verde casi negro para contraste máximo */
+    padding: 30px 50px;        /* Más espacio para el logo grande */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none; /* Quita el subrayado */
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #95d5b2; /* Cambia de color al pasar el mouse */
+}
+
+/* --- CONTENEDOR DE TEXTO --- */
+.container {
+    padding: 40px;
+    max-width: 800px;
+    margin: auto;
+    background-color: white;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1); /* Sombra suave */
+}
+
+/* --- ESTILOS DE TÍTULOS --- */
+h1, h2 {
+    color: #2d6a4f; /* Verde corporativo EcoLogic */
+}
+
+/* --- PIE DE PÁGINA --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1b4332;
+    color: white;
+    margin-top: 50px;
+}/* DISEÑO DE LOGO PREMIUM 3D */
+.nombre-logo {
+    display: inline-block;
+    font-size: 55px;           /* ¡Mucho más grande! */
+    font-weight: 900;          /* Grosor máximo */
+    font-family: 'Arial Black', sans-serif;
+    text-transform: uppercase; /* Todo en mayúsculas para más impacto */
+    
+    /* Efecto de color degradado brillante */
+    background: linear-gradient(to bottom, #5ff093 20%, #15803d 50%, #052e16 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    /* EFECTO 3D DE BLOQUE: Múltiples capas de sombra para dar volumen real */
+    filter: drop-shadow(1px 1px 0px #064e3b)
+            drop-shadow(2px 2px 0px #064e3b)
+            drop-shadow(3px 3px 0px #064e3b)
+            drop-shadow(4px 4px 0px #064e3b)
+            drop-shadow(5px 5px 15px rgba(0,0,0,0.6)); /* Sombra de profundidad */
+
+    letter-spacing: -2px;      /* Letras juntas para estilo de marca */
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Movimiento suave */
+    cursor: pointer;
+}
+
+/* EFECTO DE INTERACCIÓN: Se ilumina y se mueve al pasar el mouse */
+.nombre-logo:hover {
+    transform: translateY(-10px) scale(1.05); /* El logo "salta" hacia arriba */
+    filter: drop-shadow(0px 0px 10px #22c55e)  /* Resplandor verde (Glow) */
+            drop-shadow(0px 0px 30px rgba(34, 197, 94, 0.4));
+}/* Estilo para las imágenes de EcoLogic */
+.imagen-pro {
+    width: 100%;            /* Se ajusta al ancho del contenedor */
+    max-width: 800px;       /* Pero no crece más de 800px */
+    height: auto;           /* Mantiene la proporción para no verse estirada */
+    border-radius: 15px;    /* Bordes redondeados para que se vea moderna */
+    display: block;
+    margin: 20px auto;      /* La centra automáticamente */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2); /* Sombra para dar profundidad */
+    transition: transform 0.3s ease;
+}
+
+/* Efecto al pasar el mouse por la imagen */
+.imagen-pro:hover {
+    transform: scale(1.02); /* Se agranda un poquito, muy elegante */
+}/* En tu archivo CSS */
+.imagen-pequena {
+    width: 300px;  /* Cambia 300px por el ancho que desees */
+    height: auto;  /* Esto mantiene la proporción original y no la deforma */
+}/* En tu archivo CSS */
+.imagen-pequena {
+    width: 100%;         /* Se estira hasta ocupar todo el ancho de su contenedor... */
+    max-width: 500px;     /* ...pero nunca será más ancha que 500px */
+    height: auto;        /* Mantiene la proporción para no deformarse */
+    display: block;      /* Ayuda a centrarla y manejar márgenes */
+    margin: 20px auto;   /* Centra la imagen horizontalmente */
+}/* --- ESTILOS PARA EL GIF DE RAEE --- */
+
+/* 1. Definimos la animación de entrada suave (fade in + slide up) */
+@keyframes entradaSuaveRaee {
+    from {
+        opacity: 0;
+        transform: translateY(30px); /* Empieza un poco más abajo */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0); /* Sube a su posición original */
+    }
+}
+
+/* 2. Estilo del contenedor para centrarlo y darle fondo */
+.contenedor-gif-raee {
+    background-color: #064e3b; /* Un verde muy oscuro para contraste máximo */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+/* 3. Estilo de la imagen GIF */
+.gif-tech-raee {
+    width: 100%;           /* Ocupa todo el ancho del contenedor */
+    height: auto;          /* Mantiene la proporción para no deformarse */
+    border-radius: 10px;   /* Bordes redondeados sutiles */
+    display: block;
+    margin: 0 auto;
+    
+    /* Configuración de la animación de entrada */
+    animation: entradaSuaveRaee 1.2s ease-out forwards; 
+    
+    /* Efecto extra de borde y sombra verde suave */
+    border: 2px solid #22c55e;
+    box-shadow: 0 0 10px rgba(34, 197, 94, 0.4);
+    transition: all 0.3s ease; /* Para que el efecto hover sea suave */
+}
+
+/* 4. Efecto de resplandor intensificado (Hover) */
+.gif-tech-raee:hover {
+    transform: scale(1.03); /* Se agranda un poquito, muy elegante */
+    box-shadow: 0 0 25px rgba(34, 197, 94, 0.8); /* El resplandor verde se intensifica */
+    cursor: pointer;
+}/* ESTILOS PARA LA PÁGINA DE SOLUCIONES */
+
+.solucion-tecnologica {
+    padding: 40px;
+    text-align: center;
+}
+
+.contenedor-gif-ia {
+    background: #000; /* Fondo negro para que el GIF resalte más */
+    padding: 10px;
+    border-radius: 20px;
+    display: inline-block;
+    border: 2px solid #22c55e; /* Borde verde brillante */
+    box-shadow: 0 0 30px rgba(34, 197, 94, 0.3);
+    margin-top: 20px;
+}
+
+.gif-pro-ia {
+    width: 100%;
+    max-width: 500px; /* Tamaño ideal para no saturar */
+    border-radius: 15px;
+    display: block;
+    filter: contrast(1.1); /* Hace que los colores del GIF se vean más vivos */
+}
+
+/* Animación de pulso para el contenedor */
+.contenedor-gif-ia:hover {
+    box-shadow: 0 0 50px rgba(34, 197, 94, 0.6);
+    transform: scale(1.02);
+    transition: all 0.5s ease;
+}
